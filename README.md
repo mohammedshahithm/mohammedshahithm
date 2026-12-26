@@ -57,7 +57,14 @@ I'm open to internships, work and collaborations. [Email me](mailto:shahith337@g
 ## 📚 Core Subjects
 
 <p align="center">
-  Data Structures and Algorithms • Object-Oriented Programming • DBMS • Operating Systems • Machine Learning
+  <img src="https://img.shields.io/badge/Data_Structures_and_Algorithms-2563EB?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMiA1TDUgMThNMTIgNWw3IDEzIi8%2BPGcgZmlsbD0iI2ZmZiI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI1IiByPSIzIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjE4IiByPSIzIi8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSIxOCIgcj0iMyIvPjwvZz48L3N2Zz4%3D" alt="Data Structures and Algorithms">
+  <img src="https://img.shields.io/badge/Object--Oriented_Programming-0F766E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMiAybDkgNXYxMGwtOSA1LTktNVY3ek0zIDdsOSA1IDktNU0xMiAxMnYxMCIvPjwvc3ZnPg%3D%3D" alt="Object-Oriented Programming">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DBMS-B45309?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDV2MTRjMCA0IDE2IDQgMTYgMFY1TTQgMTJjMCA0IDE2IDQgMTYgMCIvPjwvc3ZnPg%3D%3D" alt="DBMS">
+  <img src="https://img.shields.io/badge/Operating_Systems-475569?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik0yIDRoMjB2MTNIMnpNOCAyMWg4TTEyIDE3djRNNiA4bDMgMi41MDAtMyAyLjUwME0xMSAxM2g0Ii8%2BPC9zdmc%2B" alt="Operating Systems">
+  <img src="https://img.shields.io/badge/Machine_Learning-BE123C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIGQ9Ik01IDVsMTQgN0w1IDE5TTUgNXYxNCIvPjxnIGZpbGw9IiNmZmYiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjUwMCIvPjxjaXJjbGUgY3g9IjUiIGN5PSIxOSIgcj0iMi41MDAiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjEyIiByPSIzIi8%2BPC9nPjwvc3ZnPg%3D%3D" alt="Machine Learning">
 </p>
 
 <!-- Achievements: fill this in, then delete this line and the closing arrow line below to show it.
