@@ -3,7 +3,7 @@
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
     <text x="500" y="106" font-size="52" font-weight="700" fill="#f0f6fc">Mohammed Shahith M</text>
     <rect x="275" y="130" width="450" height="34" rx="8" fill="#12261e"/>
-    <text x="500" y="153" font-family="Consolas, Menlo, monospace" font-size="19" fill="#3fb950">Hello there, fellow &lt;developers/&gt;! 👋</text>
+    <text x="500" y="153" font-family="Consolas, Menlo, monospace" font-size="19" fill="#3fb950">while (curious) { build(); learn(); }</text>
     <text x="500" y="204" font-size="22" fill="#9198a1">Software Developer  •  AI Engineer  •  Web Developer</text>
     <g fill="#161b22" stroke="#30363d" stroke-width="1.5">
       <rect x="205" y="234" width="190" height="36" rx="18"/>
