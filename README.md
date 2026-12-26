@@ -6,9 +6,7 @@
 
 ## 👨‍💻 About Me
 
-I like taking real problems, from climate risk to healthcare access, and building **AI tools** and **full-stack web apps** around them.
-
-I'm open to internships, work and collaborations. [Email me](mailto:shahith337@gmail.com) if you'd like to build something together.
+Software developer focused on turning real-world problems into **intelligent, AI-powered applications** and **reliable full-stack products**.
 
 <p align="center">
   <img src="./about.svg" alt="Currently building: ClimateShield AI (climate risk and disaster alerts), JARVIS AI (voice assistant in Python) and NalamAI (offline voice health screening, early stage)" width="100%">
