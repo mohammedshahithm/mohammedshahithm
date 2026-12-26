@@ -75,6 +75,19 @@ Software developer focused on turning real-world problems into **intelligent, AI
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=mohammedshahithm&show_icons=true&icon_color=3fb950&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=9198a1" alt="GitHub stats">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohammedshahithm&layout=compact&card_width=350&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=9198a1" alt="Most used languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mohammedshahithm&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=F0F6FC&sideNums=58A6FF&sideLabels=F0F6FC&dates=9198A1&stroke=30363D" alt="GitHub streak">
+</p>
+
+---
+
 ## 🔗 Connect With Me
 
 <p align="center">
@@ -83,4 +96,8 @@ Software developer focused on turning real-world problems into **intelligent, AI
   <a href="https://leetcode.com/u/MohammedShahith123/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
   <a href="https://www.codechef.com/users/shahith123"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
   <a href="https://codeforces.com/profile/shahith_coder123"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mohammedshahithm&style=for-the-badge&color=2ea043&label=PROFILE+VIEWS" alt="Profile views">
 </p>
