@@ -2,17 +2,17 @@
   <style>
     text { font: 17px Consolas, Menlo, "DejaVu Sans Mono", monospace; }
     .g { fill: #3fb950; } .c { fill: #f0f6fc; } .m { fill: #9198a1; } .b { fill: #58a6ff; }
-    .k { fill: #3fb950; animation: k 1.1s steps(1) infinite; }
+    .k { animation: k 1.4s steps(1) 7s infinite; }
     .t { animation: t 1s steps(12) backwards; }
     .f { animation: f .4s ease-out backwards; }
     @keyframes t { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
     @keyframes f { from { opacity: 0; } }
-    @keyframes k { 50% { opacity: 0; } }
+    @keyframes k { 65% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .k, .t, .f { animation: none; } }
   </style>
   <rect x="1" y="1" width="758" height="294" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <path d="M1 44H759" stroke="#30363d" stroke-width="1.5"/>
   <g fill="#30363d"><circle cx="24" cy="23" r="6"/><circle cx="44" cy="23" r="6"/><circle cx="64" cy="23" r="6"/></g>
   <text class="m" x="380" y="28" text-anchor="middle" style="font-size:14px">shahith@github: ~</text>
-  <g class="f" style="animation-delay:0.2s"></g><text class="g" x="32" y="80">$</text><text class="c t" style="animation-delay:0.5s;animation-duration:0.6s" x="54" y="80">whoami</text><g class="f" style="animation-delay:1.3s"><text class="m" x="54" y="108">student developer, AI/ML + full-stack web</text></g><g class="f" style="animation-delay:1.9s"><text class="g" x="32" y="148">$</text></g><text class="c t" style="animation-delay:2.1s;animation-duration:0.9s" x="54" y="148">ls ./building</text><g class="f" style="animation-delay:3.3s"><text class="b" x="54" y="176">climateshield-ai</text><text class="m" x="270" y="176">climate risk and disaster alerts</text></g><g class="f" style="animation-delay:3.8s"><text class="b" x="54" y="204">jarvis-ai</text><text class="m" x="270" y="204">voice assistant in Python</text></g><g class="f" style="animation-delay:4.3s"><text class="b" x="54" y="232">nalam-ai</text><text class="m" x="270" y="232">offline voice health screening, early stage</text></g><g class="f" style="animation-delay:5.0s"><text class="g" x="32" y="272">$</text><rect class="k" x="54" y="257" width="10" height="19"/></g>
+  <g class="f" style="animation-delay:0.2s"></g><text class="g" x="32" y="80">$</text><text class="c t" style="animation-delay:0.5s;animation-duration:0.6s" x="54" y="80">whoami</text><g class="f" style="animation-delay:1.3s"><text class="m" x="54" y="108">student developer, AI/ML + full-stack web</text></g><g class="f" style="animation-delay:1.9s"><text class="g" x="32" y="148">$</text></g><text class="c t" style="animation-delay:2.1s;animation-duration:0.9s" x="54" y="148">ls ./building</text><g class="f" style="animation-delay:3.3s"><text class="b" x="54" y="176">climateshield-ai</text><text class="m" x="270" y="176">climate risk and disaster alerts</text></g><g class="f" style="animation-delay:3.8s"><text class="b" x="54" y="204">jarvis-ai</text><text class="m" x="270" y="204">voice assistant in Python</text></g><g class="f" style="animation-delay:4.3s"><text class="b" x="54" y="232">nalam-ai</text><text class="m" x="270" y="232">offline voice health screening, early stage</text></g><g class="f" style="animation-delay:5.0s"><text class="g" x="32" y="272">$</text></g><g class="k"><text class="c t" style="animation-delay:5.3s;animation-duration:1.5s;animation-timing-function:steps(42)" x="54" y="272">git commit -m "building something useful"<tspan class="g">█</tspan></text></g>
 </svg>
